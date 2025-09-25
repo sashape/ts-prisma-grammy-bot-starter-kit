@@ -1,0 +1,35 @@
+{
+  "name": "telegram-bot",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "node esbuild.config.js",
+    "preview": "node dist/index.js",
+    "start": "pm2-runtime start ecosystem.config.js",
+    "mock": "tsx src/mock-server.ts",
+    "prisma-init": "pnpm prisma generate",
+    "prisma-migrate": "pnpm prisma migrate dev --name init",
+    "prisma-deploy": "pnpm prisma migrate deploy"
+  },
+  "dependencies": {
+    "@grammyjs/files": "^1.2.0",
+    "@prisma/client": "^6.16.2",
+    "prisma": "^6.16.2",
+    "dotenv": "^16.3.1",
+    "express": "^5.1.0",
+    "form-data": "^4.0.4",
+    "fs": "0.0.1-security",
+    "grammy": "^1.29.0",
+    "multer": "^2.0.2",
+    "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^24.5.2",
+    "esbuild": "^0.24.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
